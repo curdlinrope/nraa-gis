@@ -1,0 +1,17 @@
+[
+  {"zone_no":1,"zone_name":"Western Himalayan Region","states":["Himachal Pradesh","Jammu & Kashmir","Ladakh","Uttarakhand"]},
+  {"zone_no":2,"zone_name":"Eastern Himalayan Region","states":["Arunachal Pradesh","Assam","Manipur","Meghalaya","Mizoram","Nagaland","Sikkim","Tripura","West Bengal"]},
+  {"zone_no":3,"zone_name":"Lower Gangetic Plain Region","states":["West Bengal"]},
+  {"zone_no":4,"zone_name":"Middle Gangetic Plain Region","states":["Uttar Pradesh","Bihar"]},
+  {"zone_no":5,"zone_name":"Upper Gangetic Plain Region","states":["Uttar Pradesh"]},
+  {"zone_no":6,"zone_name":"Trans Gangetic Plain Region","states":["Chandigarh","Delhi","Haryana","Punjab","Rajasthan"]},
+  {"zone_no":7,"zone_name":"Eastern Plateau and Hills Region","states":["Chhattisgarh","Jharkhand","Madhya Pradesh","Maharashtra","Odisha","West Bengal"]},
+  {"zone_no":8,"zone_name":"Central Plateau and Hills Region","states":["Madhya Pradesh","Rajasthan","Uttar Pradesh"]},
+  {"zone_no":9,"zone_name":"Western Plateau and Hills Region","states":["Madhya Pradesh","Maharashtra"]},
+  {"zone_no":10,"zone_name":"Southern Plateau and Hills Region","states":["Andhra Pradesh","Karnataka","Tamil Nadu"]},
+  {"zone_no":11,"zone_name":"East Coast Plains and Hills Region","states":["Andhra Pradesh","Odisha","Puducherry","Tamil Nadu"]},
+  {"zone_no":12,"zone_name":"West Coast Plains and Ghat Region","states":["Goa","Karnataka","Kerala","Maharashtra","Tamil Nadu"]},
+  {"zone_no":13,"zone_name":"Gujarat Plains and Hills Region","states":["Gujarat","Dadra & Nagar Haveli and Daman & Diu"]},
+  {"zone_no":14,"zone_name":"Western Dry Region","states":["Rajasthan"]},
+  {"zone_no":15,"zone_name":"Island Region","states":["Andaman & Nicobar Islands","Lakshadweep"]}
+]
